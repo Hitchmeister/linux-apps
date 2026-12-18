@@ -1,2 +1,2 @@
 # linux-apps
-A plce for Linux apps I created
+A place for Linux apps I created
